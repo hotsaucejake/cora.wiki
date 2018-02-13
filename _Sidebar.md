@@ -2,7 +2,7 @@
 * [Hearing Messages](Hearing-Messages)
 * [Hearing Attachments](Hearing-Attachments)
 * [Sending Messages](Sending-Messages)
-* [Conversations]()
+* [Conversations](Conversations)
 * [Events]()
 
 # Advanced Topics
