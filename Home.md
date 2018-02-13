@@ -21,6 +21,18 @@ Chatbot Server for Corus360
       * [Listen for Files](#listen-for-files)
       * [Listen for Locations](#listen-for-locations)
       * [Supported Drivers](#supported-drivers)
+   * Sending Messages
+      * Introduction
+      * Single Message Replies
+      * Attachments
+         * Images
+         * Videos
+         * Audio
+         * Generic Files
+         * Location Information
+      * Type Indicators
+      * Originating Messages
+      * Sending Low-Level Requests
 
 
 ## Core Concepts
