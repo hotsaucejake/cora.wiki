@@ -97,7 +97,7 @@ $cora->group(['recipient' => '1234567890'], function($bot) {
 });
 ```
 
-## Fallbacks
+# Fallbacks
 
 Cora allows you to create a fallback method, that gets called if none of your "hears" patterns matches. You may use this feature to give Cora users guidance on how to use her.
 
