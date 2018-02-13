@@ -11,7 +11,7 @@
 * [Storing Information](Storing-Information)
 
 # Extending Cora
-* [Middleware]()
+* [Middleware](Middleware)
 * [Drivers]()
 
 # Drivers
