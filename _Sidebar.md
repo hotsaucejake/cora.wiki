@@ -7,7 +7,7 @@
 
 # Advanced Topics
 * [Natural Language Processing](Natural-Language-Processing)
-* [User Information]()
+* [User Information](User-Information)
 * [Storing Information]()
 
 # Extending Cora
