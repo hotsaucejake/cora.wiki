@@ -1,5 +1,5 @@
 # Core Concepts
-* [Hearing Messages]()
+* [Hearing Messages](Hearing-Messages)
 * [Hearing Attachments]()
 * [Sending Messages]()
 * [Conversations]()
