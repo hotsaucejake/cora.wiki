@@ -3,7 +3,7 @@
 * [Hearing Attachments](Hearing-Attachments)
 * [Sending Messages](Sending-Messages)
 * [Conversations](Conversations)
-* [Events]()
+* [Events](Events)
 
 # Advanced Topics
 * [Natural Language Processing]()
